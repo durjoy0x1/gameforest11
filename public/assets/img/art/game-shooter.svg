@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><defs><radialGradient id="g" cx=".3" cy=".25" r="1"><stop offset="0" stop-color="#60a5fa"/><stop offset=".55" stop-color="#1d4ed8"/><stop offset="1" stop-color="#0b1640"/></radialGradient>
+<linearGradient id="sh" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".9"/><stop offset="1" stop-color="#fff" stop-opacity=".55"/></linearGradient>
+<linearGradient id="gold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff3b0"/><stop offset=".45" stop-color="#fbbf24"/><stop offset="1" stop-color="#b45309"/></linearGradient>
+<filter id="ds" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="14" stdDeviation="14" flood-color="#000" flood-opacity=".35"/></filter></defs>
+<rect width="512" height="512" fill="url(#g)"/>
+<g opacity=".14" fill="#fff"><circle cx="430" cy="80" r="150"/><circle cx="60" cy="470" r="120"/></g>
+<g stroke="#fff" stroke-opacity=".07" stroke-width="2"><path d="M0 0L-300 512"/><path d="M46 0L-254 512"/><path d="M92 0L-208 512"/><path d="M138 0L-162 512"/><path d="M184 0L-116 512"/><path d="M230 0L-70 512"/><path d="M276 0L-24 512"/><path d="M322 0L22 512"/><path d="M368 0L68 512"/><path d="M414 0L114 512"/><path d="M460 0L160 512"/><path d="M506 0L206 512"/><path d="M552 0L252 512"/><path d="M598 0L298 512"/><path d="M644 0L344 512"/><path d="M690 0L390 512"/><path d="M736 0L436 512"/><path d="M782 0L482 512"/><path d="M828 0L528 512"/><path d="M874 0L574 512"/></g><g filter="url(#ds)">
+<path d="M256 96c-78 0-128 52-134 128l-6 70c-2 24 14 42 38 42h204c24 0 40-18 38-42l-6-70c-6-76-56-128-134-128z" fill="#1f2937"/>
+<path d="M150 230h212c10 0 18 8 18 18v34c0 10-8 18-18 18H150c-10 0-18-8-18-18v-34c0-10 8-18 18-18z" fill="#0f172a"/>
+<path d="M162 244h188v40H162z" fill="#22d3ee" opacity=".85"/><path d="M162 244h188v12H162z" fill="#fff" opacity=".5"/>
+<path d="M190 128c20-14 44-20 66-20" stroke="#4b5563" stroke-width="12" stroke-linecap="round" fill="none"/>
+<rect x="150" y="336" width="212" height="34" rx="10" fill="#374151"/></g>
+<g stroke="url(#sh)" stroke-width="10" fill="none" stroke-linecap="round"><circle cx="256" cy="420" r="44"/><path d="M256 360v30M256 450v30M196 420h30M286 420h30"/></g></svg>

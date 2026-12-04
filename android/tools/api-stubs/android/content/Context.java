@@ -1,0 +1,2 @@
+package android.content;
+public abstract class Context { public abstract Context getApplicationContext(); public int checkSelfPermission(String p){return 0;} public ContentResolver getContentResolver(){return null;} public final int getColor(int id){return 0;} public final String getString(int id){return "";} public void startActivity(Intent i){} public static final String POWER_SERVICE="power"; public Object getSystemService(String n){return null;} public String getPackageName(){return "x";} }

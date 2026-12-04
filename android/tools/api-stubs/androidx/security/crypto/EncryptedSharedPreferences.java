@@ -1,0 +1,2 @@
+package androidx.security.crypto; public final class EncryptedSharedPreferences { public enum PrefKeyEncryptionScheme { AES256_SIV } public enum PrefValueEncryptionScheme { AES256_GCM }
+ public static android.content.SharedPreferences create(String f, String a, android.content.Context c, PrefKeyEncryptionScheme k, PrefValueEncryptionScheme v) throws java.security.GeneralSecurityException, java.io.IOException {return null;} }

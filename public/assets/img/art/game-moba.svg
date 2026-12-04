@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><defs><radialGradient id="g" cx=".3" cy=".25" r="1"><stop offset="0" stop-color="#a5f3fc"/><stop offset=".55" stop-color="#0d9488"/><stop offset="1" stop-color="#042f2e"/></radialGradient>
+<linearGradient id="sh" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".9"/><stop offset="1" stop-color="#fff" stop-opacity=".55"/></linearGradient>
+<linearGradient id="gold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff3b0"/><stop offset=".45" stop-color="#fbbf24"/><stop offset="1" stop-color="#b45309"/></linearGradient>
+<filter id="ds" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="14" stdDeviation="14" flood-color="#000" flood-opacity=".35"/></filter></defs>
+<rect width="512" height="512" fill="url(#g)"/>
+<g opacity=".14" fill="#fff"><circle cx="430" cy="80" r="150"/><circle cx="60" cy="470" r="120"/></g>
+<g stroke="#fff" stroke-opacity=".07" stroke-width="2"><path d="M0 0L-300 512"/><path d="M46 0L-254 512"/><path d="M92 0L-208 512"/><path d="M138 0L-162 512"/><path d="M184 0L-116 512"/><path d="M230 0L-70 512"/><path d="M276 0L-24 512"/><path d="M322 0L22 512"/><path d="M368 0L68 512"/><path d="M414 0L114 512"/><path d="M460 0L160 512"/><path d="M506 0L206 512"/><path d="M552 0L252 512"/><path d="M598 0L298 512"/><path d="M644 0L344 512"/><path d="M690 0L390 512"/><path d="M736 0L436 512"/><path d="M782 0L482 512"/><path d="M828 0L528 512"/><path d="M874 0L574 512"/></g><g filter="url(#ds)">
+<path d="M256 120l130 46v96c0 84-56 142-130 170-74-28-130-86-130-170v-96z" fill="#0f766e" stroke="#ccfbf1" stroke-width="10"/>
+<g stroke="#f8fafc" stroke-width="20" stroke-linecap="round"><path d="M120 100l272 272"/><path d="M392 100L120 372"/></g>
+<g fill="url(#gold)"><rect x="92" y="352" width="70" height="22" rx="8" transform="rotate(-45 127 363)"/><rect x="350" y="352" width="70" height="22" rx="8" transform="rotate(45 385 363)"/></g>
+<circle cx="256" cy="236" r="40" fill="url(#gold)"/><path d="M256 210l10 20 22 3-16 15 4 22-20-11-20 11 4-22-16-15 22-3z" fill="#7c2d12"/></g></svg>

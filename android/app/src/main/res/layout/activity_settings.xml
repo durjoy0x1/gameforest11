@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="16dp">
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingBottom="12dp"
+            android:text="1. In the website admin: Payment Verification → Payment phones → Register a payment phone (enter this phone's bKash / Nagad / Rocket merchant numbers).\n2. Copy the Server URL, Device ID and Device secret shown there into the fields below.\n3. Tap Save &amp; test connection." />
+        <EditText android:id="@+id/e_url" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="@string/server_url" android:inputType="textUri" />
+        <EditText android:id="@+id/e_device" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="@string/device_id" android:inputType="textCapCharacters" />
+        <EditText android:id="@+id/e_secret" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="@string/device_secret" android:inputType="textPassword" />
+        <Button android:id="@+id/b_test" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/test" />
+        <TextView android:id="@+id/result" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingTop="8dp" android:paddingBottom="12dp" />
+        <Button android:id="@+id/b_scan" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/scan" />
+        <Button android:id="@+id/b_battery" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/battery" />
+        <Button android:id="@+id/b_perms" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/app_perms" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingTop="12dp" android:textSize="12sp"
+            android:text="Battery tips: also set Battery → Unrestricted for this app, and on Xiaomi / Oppo / Vivo / Realme phones turn on Autostart. Keep mobile data or Wi-Fi on; SMS received while offline are kept and uploaded on reconnect." />
+        <Button android:id="@+id/b_forget" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/forget" />
+    </LinearLayout>
+</ScrollView>

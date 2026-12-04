@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:padding="12dp">
+    <TextView android:id="@+id/status" android:layout_width="match_parent" android:layout_height="wrap_content" android:textSize="13sp" android:padding="8dp" android:background="#EEF6F1" />
+    <TextView android:id="@+id/warn" android:layout_width="match_parent" android:layout_height="wrap_content" android:textSize="14sp" android:textColor="@color/bad" android:paddingTop="8dp" android:visibility="gone" />
+    <Button android:id="@+id/fix" android:layout_width="wrap_content" android:layout_height="wrap_content" android:visibility="gone" />
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:paddingTop="6dp">
+        <Button android:id="@+id/tab_new" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:text="@string/tab_new" android:textSize="12sp" />
+        <Button android:id="@+id/tab_confirmed" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:text="@string/tab_confirmed" android:textSize="12sp" />
+        <Button android:id="@+id/tab_archive" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:text="@string/tab_archive" android:textSize="12sp" />
+    </LinearLayout>
+    <FrameLayout android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1">
+        <ListView android:id="@+id/list" android:layout_width="match_parent" android:layout_height="match_parent" />
+        <TextView android:id="@+id/empty" android:layout_width="match_parent" android:layout_height="match_parent" android:gravity="center" android:text="@string/empty" />
+    </FrameLayout>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+        <Button android:id="@+id/sync" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:text="@string/sync_now" />
+        <Button android:id="@+id/settings" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:text="@string/settings" />
+    </LinearLayout>
+</LinearLayout>

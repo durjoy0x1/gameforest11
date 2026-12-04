@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">GF Payments</string>
+    <string name="settings">Settings</string>
+    <string name="tab_new">New Payments</string>
+    <string name="tab_confirmed">Confirmed Orders</string>
+    <string name="tab_archive">Draft / Archive</string>
+    <string name="sync_now">Sync now</string>
+    <string name="empty">Nothing here yet.</string>
+    <string name="perm_needed">SMS permission is required to read merchant payment SMS from 25274-bKash, 62423-NAGAD and 16216-Rocket. All other SMS are ignored and never stored. Without it, no payment can be verified automatically.</string>
+    <string name="server_url">Server URL (e.g. https://yourdomain.com)</string>
+    <string name="device_id">Device ID (GFD-…)</string>
+    <string name="device_secret">Device secret (shown once in the admin panel)</string>
+    <string name="save">Save</string>
+    <string name="test">Save &amp; test connection</string>
+    <string name="scan">Scan inbox (last 48 hours)</string>
+    <string name="battery">Allow background sync (battery optimisation)</string>
+    <string name="app_perms">Open app permissions</string>
+    <string name="forget">Remove credentials from this phone</string>
+</resources>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Debug builds only: allow http:// for testing against a local XAMPP server on your Wi-Fi
+     (the server must also set 'device_api_allow_http' => true in config.php). Never use in production. -->
+<network-security-config>
+    <base-config cleartextTrafficPermitted="true" />
+</network-security-config>

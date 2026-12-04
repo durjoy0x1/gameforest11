@@ -1,0 +1,2 @@
+-keep class com.gameforest.payments.SyncWorker { *; }
+-keep class com.gameforest.payments.SmsReceiver { *; }

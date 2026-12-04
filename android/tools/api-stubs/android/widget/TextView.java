@@ -1,0 +1,1 @@
+package android.widget; public class TextView extends android.view.View { public final void setText(CharSequence s){} public final void setText(int r){} public void setTextColor(int c){} public final void setHint(CharSequence h){} public CharSequence getText(){return "";} }

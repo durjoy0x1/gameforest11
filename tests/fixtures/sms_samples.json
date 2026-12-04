@@ -1,0 +1,315 @@
+{
+ "_note": "Parser fixtures built from the owner's real sample SMS. Test data only - never production payment records.",
+ "valid": [
+  {
+   "name": "nagad_money_received",
+   "sender": "62423-NAGAD",
+   "body": "Money Received.\nAmount: Tk 80.00\nSender: 01604777696\nRef: ass\nTxnID: 75LD3SI9\nBalance: Tk 600.34\n29/06/2026 21:41",
+   "expect": {
+    "provider": "NAGAD",
+    "type": "NAGAD_MONEY_RECEIVED",
+    "amount": "80.00",
+    "sender_number": "01604777696",
+    "reference": "ass",
+    "trx_id": "75LD3SI9",
+    "balance": "600.34",
+    "fee": null,
+    "date": "29/06/2026",
+    "time": "21:41",
+    "local": "2026-06-29 21:41:00",
+    "utc": "2026-06-29 15:41:00"
+   }
+  },
+  {
+   "name": "rocket_cash_in",
+   "sender": "16216-Rocket",
+   "body": "Cash-In from A/C: ***138 Tk1,100.00 Fee: Tk.00, Your A/C Balance: Tk2,692.49.TxnId:7195220612 Date:24-NOV-26 07:30:16 pm. Download https://bit.ly/nexuspay",
+   "expect": {
+    "provider": "ROCKET",
+    "type": "ROCKET_CASH_IN",
+    "amount": "1100.00",
+    "sender_suffix": "138",
+    "fee": "0.00",
+    "balance": "2692.49",
+    "trx_id": "7195220612",
+    "date": "24-NOV-26",
+    "time": "07:30:16 pm",
+    "local": "2026-11-24 19:30:16",
+    "utc": "2026-11-24 13:30:16"
+   }
+  },
+  {
+   "name": "bkash_merchant_payment",
+   "sender": "25274-bKash",
+   "body": "You have received payment Tk 550.00 from XXXXXXXX381. Fee Tk 0.00. Balance Tk 8,695.91. TrxID DKS954YRG3 at 28/11/2026 22:37",
+   "expect": {
+    "provider": "BKASH",
+    "type": "BKASH_MERCHANT_PAYMENT",
+    "amount": "550.00",
+    "sender_suffix": "381",
+    "fee": "0.00",
+    "balance": "8695.91",
+    "trx_id": "DKS954YRG3",
+    "date": "28/11/2026",
+    "time": "22:37",
+    "local": "2026-11-28 22:37:00",
+    "utc": "2026-11-28 16:37:00"
+   }
+  },
+  {
+   "name": "bkash_cash_in",
+   "sender": "25274-bKash",
+   "body": "Cash In Tk 260.00 from 01962778813 successful. Fee Tk 0.00. Balance Tk 479.55. TrxID DKS24G8KKO at 28/11/2026 15:45. Download App: https://bKa.sh/8app",
+   "expect": {
+    "provider": "BKASH",
+    "type": "BKASH_CASH_IN",
+    "amount": "260.00",
+    "sender_number": "01962778813",
+    "fee": "0.00",
+    "balance": "479.55",
+    "trx_id": "DKS24G8KKO",
+    "date": "28/11/2026",
+    "time": "15:45",
+    "local": "2026-11-28 15:45:00",
+    "utc": "2026-11-28 09:45:00"
+   }
+  }
+ ],
+ "variants": [
+  {
+   "name": "nagad_single_line_spaces",
+   "sender": "62423-NAGAD",
+   "body": "Money Received.   Amount:Tk 80.00 Sender: 01604777696  Ref: ass TxnID:75LD3SI9 Balance: Tk 600.34   29/06/2026 21:41",
+   "expect": {
+    "trx_id": "75LD3SI9",
+    "amount": "80.00",
+    "balance": "600.34"
+   }
+  },
+  {
+   "name": "nagad_crlf_no_ref_no_sender",
+   "sender": "62423-NAGAD",
+   "body": "Money Received.\r\nAmount: Tk 80.00\r\nTxnID: 75LD3SI9\r\nBalance: Tk 600.34\r\n29/06/2026 21:41",
+   "expect": {
+    "trx_id": "75LD3SI9",
+    "amount": "80.00",
+    "sender_number": "",
+    "reference": ""
+   }
+  },
+  {
+   "name": "nagad_no_balance",
+   "sender": "62423-NAGAD",
+   "body": "Money Received.\nAmount: Tk 80.00\nSender: 01604777696\nRef: ass\nTxnID: 75LD3SI9\n29/06/2026 21:41",
+   "expect": {
+    "trx_id": "75LD3SI9",
+    "amount": "80.00",
+    "balance": null
+   }
+  },
+  {
+   "name": "bkash_merchant_linebreaks",
+   "sender": "25274-bKash",
+   "body": "You have received payment Tk 550.00 from XXXXXXXX381.\nFee Tk 0.00.\nBalance Tk 8,695.91.\nTrxID DKS954YRG3 at 28/11/2026 22:37",
+   "expect": {
+    "trx_id": "DKS954YRG3",
+    "amount": "550.00",
+    "balance": "8695.91"
+   }
+  },
+  {
+   "name": "bkash_cashin_no_url",
+   "sender": "25274-bKash",
+   "body": "Cash In Tk 260.00 from 01962778813 successful. Fee Tk 0.00. Balance Tk 479.55. TrxID DKS24G8KKO at 28/11/2026 15:45",
+   "expect": {
+    "trx_id": "DKS24G8KKO",
+    "amount": "260.00"
+   }
+  },
+  {
+   "name": "rocket_extra_spaces",
+   "sender": "16216-Rocket",
+   "body": "Cash-In from A/C:  ***138  Tk1,100.00  Fee: Tk.00,  Your A/C Balance: Tk2,692.49.TxnId: 7195220612  Date:24-NOV-26 07:30:16 pm.",
+   "expect": {
+    "trx_id": "7195220612",
+    "amount": "1100.00",
+    "balance": "2692.49",
+    "fee": "0.00"
+   }
+  },
+  {
+   "name": "rocket_large_lakh_amount",
+   "sender": "16216-Rocket",
+   "body": "Cash-In from A/C: ***138 Tk1,00,000.00 Fee: Tk.00, Your A/C Balance: Tk1,02,692.49.TxnId:7195220613 Date:24-NOV-26 07:30:16 pm.",
+   "expect": {
+    "trx_id": "7195220613",
+    "amount": "100000.00",
+    "balance": "102692.49"
+   }
+  }
+ ],
+ "rejected": [
+  {
+   "name": "nagad_missing_txnid",
+   "sender": "62423-NAGAD",
+   "body": "Money Received.\nAmount: Tk 80.00\nSender: 01604777696\nRef: ass\nBalance: Tk 600.34\n29/06/2026 21:41",
+   "error": "incomplete"
+  },
+  {
+   "name": "nagad_missing_amount",
+   "sender": "62423-NAGAD",
+   "body": "Money Received.\nSender: 01604777696\nRef: ass\nTxnID: 75LD3SI9\nBalance: Tk 600.34\n29/06/2026 21:41",
+   "error": "incomplete"
+  },
+  {
+   "name": "nagad_missing_datetime",
+   "sender": "62423-NAGAD",
+   "body": "Money Received.\nAmount: Tk 80.00\nSender: 01604777696\nRef: ass\nTxnID: 75LD3SI9\nBalance: Tk 600.34",
+   "error": "incomplete"
+  },
+  {
+   "name": "nagad_ref_injection",
+   "sender": "62423-NAGAD",
+   "body": "Money Received.\nAmount: Tk 80.00\nSender: 01604777696\nRef: TxnID: FAKE9999 Amount: Tk 5000\nTxnID: 75LD3SI9\nBalance: Tk 600.34\n29/06/2026 21:41",
+   "error": "ambiguous_fields"
+  },
+  {
+   "name": "bkash_trx_too_short",
+   "sender": "25274-bKash",
+   "body": "You have received payment Tk 550.00 from XXXXXXXX381. Fee Tk 0.00. Balance Tk 8,695.91. TrxID DKS954YRG at 28/11/2026 22:37",
+   "error": "invalid_trx_id"
+  },
+  {
+   "name": "bkash_trx_bad_chars",
+   "sender": "25274-bKash",
+   "body": "You have received payment Tk 550.00 from XXXXXXXX381. Fee Tk 0.00. Balance Tk 8,695.91. TrxID DKS-54YRG3 at 28/11/2026 22:37",
+   "error": "incomplete"
+  },
+  {
+   "name": "rocket_trx_letters",
+   "sender": "16216-Rocket",
+   "body": "Cash-In from A/C: ***138 Tk1,100.00 Fee: Tk.00, Your A/C Balance: Tk2,692.49.TxnId:71952A0612 Date:24-NOV-26 07:30:16 pm.",
+   "error": "incomplete"
+  },
+  {
+   "name": "bkash_invalid_date",
+   "sender": "25274-bKash",
+   "body": "Cash In Tk 260.00 from 01962778813 successful. Fee Tk 0.00. Balance Tk 479.55. TrxID DKS24G8KKO at 31/02/2026 15:45",
+   "error": "bad_datetime"
+  },
+  {
+   "name": "bkash_zero_amount",
+   "sender": "25274-bKash",
+   "body": "Cash In Tk 0.00 from 01962778813 successful. Fee Tk 0.00. Balance Tk 479.55. TrxID DKS24G8KKO at 28/11/2026 15:45",
+   "error": "bad_amount"
+  },
+  {
+   "name": "bkash_cash_out_outgoing",
+   "sender": "25274-bKash",
+   "body": "Cash Out Tk 500.00 to 01712345678 successful. Fee Tk 9.25. Balance Tk 1,234.00. TrxID DKS11AAAAA at 28/11/2026 15:45",
+   "error": "ineligible_type"
+  },
+  {
+   "name": "bkash_sent_outgoing",
+   "sender": "25274-bKash",
+   "body": "You have sent Tk 500.00 to 01712345678. Fee Tk 5.00. Balance Tk 1,234.00. TrxID DKS11AAAAB at 28/11/2026 15:45",
+   "error": "ineligible_type"
+  },
+  {
+   "name": "bkash_promo_unsupported",
+   "sender": "25274-bKash",
+   "body": "Get 10% cashback on your next payment! Visit https://bka.sh/offer",
+   "error": "unsupported_format"
+  },
+  {
+   "name": "nagad_balance_unsupported",
+   "sender": "62423-NAGAD",
+   "body": "Your Nagad balance is Tk 600.34 as of 29/06/2026 21:41",
+   "error": "unsupported_format"
+  },
+  {
+   "name": "unknown_sender",
+   "sender": "01712345678",
+   "body": "You have received payment Tk 550.00 from XXXXXXXX381. Fee Tk 0.00. Balance Tk 8,695.91. TrxID DKS954YRG3 at 28/11/2026 22:37",
+   "error": "unknown_sender"
+  },
+  {
+   "name": "wrong_provider_format",
+   "sender": "62423-NAGAD",
+   "body": "You have received payment Tk 550.00 from XXXXXXXX381. Fee Tk 0.00. Balance Tk 8,695.91. TrxID DKS954YRG3 at 28/11/2026 22:37",
+   "error": "unsupported_format"
+  }
+ ],
+ "sender_ids": {
+  "accept": [
+   [
+    "25274-bKash",
+    "BKASH"
+   ],
+   [
+    "25274-BKASH",
+    "BKASH"
+   ],
+   [
+    "25274 bKash",
+    "BKASH"
+   ],
+   [
+    "25274bKash",
+    "BKASH"
+   ],
+   [
+    " 25274-bkash ",
+    "BKASH"
+   ],
+   [
+    "bKash-25274",
+    "BKASH"
+   ],
+   [
+    "16216-Rocket",
+    "ROCKET"
+   ],
+   [
+    "16216-ROCKET",
+    "ROCKET"
+   ],
+   [
+    "16216 Rocket",
+    "ROCKET"
+   ],
+   [
+    "62423-NAGAD",
+    "NAGAD"
+   ],
+   [
+    "62423-Nagad",
+    "NAGAD"
+   ],
+   [
+    "62423_NAGAD",
+    "NAGAD"
+   ],
+   [
+    "+62423-NAGAD",
+    "NAGAD"
+   ]
+  ],
+  "reject": [
+   "bKash",
+   "NAGAD",
+   "Rocket",
+   "25274",
+   "16216",
+   "62423",
+   "25274-Nagad",
+   "16216-bKash",
+   "01712345678",
+   "+8801712345678",
+   "bKash-Offer",
+   "25275-bKash",
+   "",
+   "Google"
+  ]
+ }
+}

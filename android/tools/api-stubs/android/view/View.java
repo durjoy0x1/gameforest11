@@ -1,0 +1,1 @@
+package android.view; public class View { public interface OnClickListener { void onClick(View v); } public void setOnClickListener(OnClickListener l){} public void setEnabled(boolean e){} public static final int VISIBLE=0, GONE=8; public void setVisibility(int v){} public <T extends View> T findViewById(int id){return null;} }
